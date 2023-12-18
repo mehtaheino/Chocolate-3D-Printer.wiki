@@ -53,4 +53,20 @@ For chocolate prints, hollow objects are often more successful:
   - A small menu will appear, specify the desired number of additional models and click "Copy."
 - Printing multiple models can decrease average print time per part and improve success rates due to better cooling. 
 
+## 7. Solid Part/Filled Part:
+
+1. Infill
+   a. Infill percentage can range from 20% to 40% depending on the model.
+2. Print Multiple Part Bodies
+3. Top and Bottom Solid Layers
+   a. Use 1 to 2 bottom layers to avoid mess.
+   b. For top layers, use 2 or 3 layers.
+4. Speed
+   a. Decrease printing speed for filled parts as they take longer to print.
+5. Fan Speed
+   a. Highly recommended not to change fan speed if possible.
+   b. If needed, a 10-20% increase can be considered.
+6. Merge All Outlines into a Single Solid Model
+   a. Useful in some models, but may cause issues in others. Try enabling/disabling to see what works best.
+
 
