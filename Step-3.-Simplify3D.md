@@ -115,7 +115,6 @@ If you need to customize any settings, click “Show Advanced”. Refer to the a
 - It's important to check the stl export file properties, such as angular tolerances and deviation (we recommend 0.05mm deviation and 3 degrees or less for high quality parts).
 - Another option is to download ready stl file directly from free websites such as thingiverse.com, grabcad.com, myminifactory.com.
 
-## 15. 
 
 
 
