@@ -10,13 +10,13 @@ Getting started with MANU Easy 3D Food Printer
 6. Temperature & Fan speed
 7. Slicing best practices
 
-##  Opening the Cardboard Box:
+## 2. Opening the Cardboard Box:
 
 - Ensure you're handling the package correctly upon receipt; it includes shipping labels and a warning sticker.
 - Place the package on the floor and cut the tape on the top to open it.
 - The accessories are placed on top, while the printer is below them.
 
-## 2. Accessories Included in the Box:
+## 3. Accessories Included in the Box:
 
 1. Power supply
 2. Power cord
@@ -30,9 +30,9 @@ Getting started with MANU Easy 3D Food Printer
 6. Two build plates:
    - Standard Manu Easy polypropylene Build plates (food safe)
 
- ## 3. Opening the first layer of the box
+ ## 4. Opening the first layer of the box
 
-## 4. Lift Out the Printer
+## 5. Lift Out the Printer
 
 Note about packaging: Save the product packaging and protection foams in case of warranty services.
 
@@ -43,24 +43,24 @@ Note about packaging: Save the product packaging and protection foams in case of
 
 - It's recommended to have two people for lifting as the printer weighs close to 30kg.
 
-## 5. Remove Transport Packaging Tape
+## 6. Remove Transport Packaging Tape
 
 - Red tape has been placed for safe transportation.
 - Remove the red tapes.
 
-## 6. Arm Unpackaging
+## 7. Arm Unpackaging
 
 - Slide the arm head manually to the middle from [1.] to position [2.] on the top of the printer.
 - It's important to move the arm head to the safe [2] position before proceeding further.
 
-## 7. Connecting Power
+## 8. Connecting Power
 
 - Connect your power plug [2.] to receptacle [1.], facing the flat side toward the back of the printer.
 - Press the power switch [3.] to turn on the machine.
 - To turn off the power, press the switch to the off-position [4.].
 - When removing the power plug, ensure to pull it from the connector frame, not the wire (it has a strain relief safety lock).
 
-## 8. Rotation Function
+## 9. Rotation Function
 
 To face the nozzle up:
 1. Open the lever.
@@ -70,7 +70,7 @@ To face the nozzle down:
 1. Hold the printer head from the middle and rotate the entire cylinder anti-clockwise.
 2. Lock the lever.
 
-## 9. Next Steps:
+## 10. Next Steps:
 
 - Now that the printer is powered up, utilize the touchscreen to set up Wi-Fi and load the material. [Link to next step]
 - Connect WiFi.
