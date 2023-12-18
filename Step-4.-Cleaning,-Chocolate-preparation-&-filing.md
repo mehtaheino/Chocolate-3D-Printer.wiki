@@ -60,7 +60,7 @@ Note: Ensure the nozzle hole is absolutely clean!
 - Lower the piston to the X position.
   - To move the piston to the X position, click "retract" on the screen or from the Duet interface.
 
-## 9. B.1 - Seeding Guide: Preparation Checklist
+## 9. B - 1 - Seeding Guide: Preparation Checklist
 
 1. Microwave (440 watts)
 2. Timer
@@ -75,7 +75,7 @@ Important Note:
 Ensure precise timing using the timer.
 Even a 2-second difference can affect your print!
 
-## 10. B.2 - Seeding guide
+## 10. B - 2 - Seeding guide
 
 1. Heat the coffee cup for 20 seconds.
    - Measure the cup temperature with a thermometer.
