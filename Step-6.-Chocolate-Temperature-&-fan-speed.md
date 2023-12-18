@@ -73,5 +73,4 @@ To adjust the cylinder temperature:
 3. Adjust the slider to change the speed of the fan.
    - It's recommended to use the default low fan speed.
 
-## 9. 
 
