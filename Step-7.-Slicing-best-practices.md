@@ -69,4 +69,17 @@ For chocolate prints, hollow objects are often more successful:
 6. Merge All Outlines into a Single Solid Model
    a. Useful in some models, but may cause issues in others. Try enabling/disabling to see what works best.
 
+## 8. Troubleshooting:
+
+1. Dot-Dot Line on 1st Layer
+   a. Nozzle is too high from the bed. Lower the nozzle height.
+   b. Adjust nozzle height accordingly.
+
+2. Wave-like Shape Formation
+   a. Excessive heat causes slow cooling of chocolate, leading to sagging. Lower the temperature to 32-34 degrees Celsius by adding broken chocolate pieces.
+   b. Check printer standby temperature.
+
+3. Gap Between Lines
+   a. Nozzle might be dirty. Clean the nozzle.
+
 
