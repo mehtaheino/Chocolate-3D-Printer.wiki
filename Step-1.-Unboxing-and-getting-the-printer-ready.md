@@ -2,7 +2,7 @@
 
 Getting started with MANU Easy 3D Food Printer
 
-1. `Unboxing and getting the printer ready`
+1. Unboxing and getting the printer ready
 2. Connect wifi
 3. Setup Simplify3D
 4. Cleaning, Chocolate preparation & filing
