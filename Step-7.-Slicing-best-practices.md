@@ -6,7 +6,7 @@
 4. Cleaning, preparation & filing
 5. First print
 6. Temperature & Fan speed
-7. `Slicing best practices`
+7. Slicing best practices
 
 ## 2. Nozzle Size Adjustments
 
