@@ -4,7 +4,7 @@
 2. Connect wifi
 3. Setup Simplify3D
 4. Cleaning, preparation & filing
-5. `First print`
+5. First print
 6. Temperature & Fan speed
 7. Slicing best practices
 
