@@ -5,7 +5,7 @@
 3. Setup Simplify3D
 4. Cleaning, preparation & filing
 5. First print
-6. `Temperature & Fan speed`
+6. Temperature & Fan speed
 7. Slicing best practices
 Slide
 
