@@ -1,6 +1,8 @@
-# Welcome to the MANU 3D Printer Documentation
+# Welcome to the MANU Chocolate 3D Pritner Documentation
 
-This page provides comprehensive documentation for the MANU 3D Printer, an extrusion-based FFF printer. The printer was manufactured between 2020 and 2021.
+This page provides comprehensive documentation for the MANU Food 3D Printer, Piston Extrusion-Based Chocolate 3D Printer. The printer was manufactured between 2020 and 2021.
+
+![MANU Chocolate 3D Pritner](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/a3982d5874da72a0654b9f23edc0ce1ae0198f48/Assets%20-%20Images%20and%20PDF/IMG_9027%402x%20v1.jpg)
 
 ## Technical Support
 
@@ -10,15 +12,15 @@ Please feel free to reach out if you require assistance with our products or ser
 
 ## Assistance Options:
 
-* Helpdesk - Customer Support: [Email address]
-* Printer Documentation: https://github.com/mikaellofgren/PrinterSetup
+* Helpdesk - Customer Support: support@mehtaheino.com
+* Printer Documentation: https://github.com/mehtaheino/MANU-3D-Printer/wiki
 * Discussion (Q&A) on GitHub: https://github.com/orgs/mehtaheino/discussions
 
-## Chocolate Printer Documentation
+## MANU 3D Printer
 
 Please refer to the following links for documentation specific to the Chocolate Printer:
 
-* Printer Documentation: https://github.com/mikaellofgren/PrinterSetup
+* Printer Documentation: https://github.com/mehtaheino/MANU-3D-Printer/wiki
 * Discussion (Q&A) on GitHub: https://github.com/orgs/mehtaheino/discussions
 
 ## Table of Contents
