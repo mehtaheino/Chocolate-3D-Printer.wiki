@@ -1,5 +1,5 @@
 ## Home
-https://github.com/mehtaheino/MANU-3D-Printer/wiki
+https://github.com/mehtaheino/Chocolate-3D-Printer/wiki
 
 ## MANU 3D Printer, an extrusion-based FFF printer
 
