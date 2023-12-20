@@ -1,0 +1,1 @@
+Copyright © 2015-2023 Mehta Heino Industries Oy. All rights reserved.
