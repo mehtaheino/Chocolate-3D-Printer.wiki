@@ -12,8 +12,7 @@ Please feel free to reach out if you require assistance with our products or ser
 
 ## Assistance Options:
 
-* Helpdesk - Customer Support: support@mehtaheino.com
-* Printer Documentation: https://github.com/mehtaheino/MANU-3D-Printer/wiki
+* Printer Documentation: https://github.com/mehtaheino/Chocolate-3D-Printer/wiki
 * Discussion (Q&A) on GitHub: https://github.com/orgs/mehtaheino/discussions
 
 ## MANU 3D Printer
