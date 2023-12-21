@@ -1,125 +1,128 @@
-## 1. Getting started with MANU Easy Food 3D Printer
+## 1. **Licences of Simplify3D**
 
-1. Unboxing and getting the printer ready
-2. Connect wifi
-3. Setup Simplify3D
-4. Cleaning, Chocolate preparation & filing
-5. First print
-6. Temperature & Fan speed
-7. Slicing best practices
+1. We'll send your login information via email for account activation.
+2. Upon purchasing the MANU Easy Food 3D Printer, the signup URL is emailed to you.
+3. Log in to Simplify3D Cloud at https://cloud.simplify3d.com/account/login.
+4. Use the "Email address" where you received the link as your Username.
+5. Your Password will be mentioned in the email.
+6. Once logged in, you'll have access to download the Simplify3D software.
 
-## 2. Licenses for Simplify3D:
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00022.png)
 
-- Upon purchasing the MANU Easy Food 3D Printer, login details will be sent via email to activate your account.
-- A sign-up URL will be sent to your email upon purchase. Use it to log in to Simplify3D Cloud: [Simplify3D Cloud Login]()
-  - Username: Use the email address where the link was sent.
-  - Password: Provided in the email.
-- Once logged in, you can download the Simplify3D software.
+## 2. **Install Simplify3D**
 
-## 3. Installing Simplify3D:
+1. After logging in, download the latest software version from the provided link.
+2. Install the Simplify3D software.
+3. Open the installed software to proceed.
 
-- After logging in, download the latest software version from [here](link).
-- Install the Simplify3D software.
-- Open the software.
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00021.png)
 
-## 4. First Time Setup in Simplify3D:
+## 3. **Simplify3D: Opening for the First Time**
 
-- Use the same Username and Password as mentioned above.
-- When the configuration assistant pops up, press Cancel.
+- Use the same Username and Password as mentioned previously.
+- If the configuration assistant pops up, click on Cancel to proceed.
 
-## 5. Downloading Material Printing Profiles (.fff files):
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00020.png)
 
-- Go to wiki.mehtaheino.com and select MANU Easy Food.
-- Scroll down to find the profiles section.
-- Choose the material you intend to print.
-- Download the appropriate .fff profile for Simplify3D from the designated folder.
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00019.png)
 
-## 6. Importing Material Slicing Profile (FFF):
+## 4. **Download Material Printing Profiles (.fff files)**
 
-- Click on "Import FFF profile".
-- Select the downloaded profile for import.
-  
-IMPORTANT:
-Ensure you're using the correct slicing profile. Using the wrong profile can lead to printer crashes and potentially damage your 3D print or printer.
+1. Visit wiki.mehtaheino.com to access the latest profiles.
+2. Choose "MANU Easy food" and navigate to the profiles section.
+3. Scroll to find the profile suitable for your printing material.
+4. Download the profile designed for your material.
+5. The Manu Easy Food 3D Printer is compatible with Cura and Simplify3D Software.
+6. Opt for the Simplify3D folder and download the .fff profile.
 
-## 7. Importing Your STL File:
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00018.png)
 
-- Click the Import button to import your STL file.
-- Locate your file and open it.
-- The model will appear on the main page of Simplify3D.
+## 5. **Import Material Slicing Profile (FFF)**
 
-## 8. Choosing the Profile:
+1. Click on “Import FFF profile” within the software.
+2. Select the downloaded profile and proceed to import it.
 
-- Edit process 1:
-  - Add one process if there are none.
-  - Simplify3D processes can be used to change settings while printing (see advanced tutorial).
-- Select Profile:
-  - Choose the profile for the material you are printing.
-  - If you make changes like disabling/enabling supports, click “Update Profile” to save the changes.
+**IMPORTANT:**
+Ensure the correct slicing profile is used to avoid potential crashes or damage to the printer.
 
-IMPORTANT:
-Check carefully that you have the right profile. Choosing the wrong profile can cause damage to your print or printer!
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00017.png)
 
-## 9. Profile Settings:
+## 6. **Import Your STL File**
 
-- Set the infill percentage if needed.
-- Press OK to continue.
+1. Click the "Import" button within Simplify3D.
+2. Locate your STL file and open it.
+3. The model will display on the main page of Simplify3D.
 
-If you need to customize any settings, click “Show Advanced”. Refer to the advanced tutorial for more info.
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00016.png)
 
-## 10. Preparing the Part:
+## 7. **Choose the Profile**
 
-- Double click the part to open the side panel on the right.
-- Use this panel to adjust position, scale, and rotation of the part.
-- Ensure the part has a stable first layer by rotating it if needed.
-- Click “Prepare to Print” when your model and profile settings are ready.
+- Access Process 1 in Simplify3D.
+- Add a process if none exist.
+- Simplify3D processes enable real-time settings adjustments.
+- Choose the appropriate profile for your material.
+- If making changes like enabling/disabling supports, click “Update Profile” to preserve modifications.
+- **IMPORTANT:** Double-check the chosen profile to avoid potential print or printer damage.
 
-## 11. Saving the G-code:
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00015.png)
 
-- Preview your model layer by layer for inspection.
-- Use the layers bar at the bottom to navigate through individual layers.
-- Select "Toolpaths to Disk."
+## 8. **Profile Settings**
+
+- Adjust the infill percentage as required.
+- Confirm changes by pressing OK.
+- For further customization, click “Show Advanced” for additional settings. Refer to the advanced tutorial for detailed information.
+
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00014.png)
+
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00013.png)
+
+- Make sure to rotate the part so it has a stable first layer to start with.
+-> Double click the part to open sidepanel on right. From there position, scale and rotation modifications can be done.
+- Press “Prepare to print” when you have model and setting profile ready.
+
+## 9. **Save G-code**
+
+- Review your model using the preview option to visualize layer-by-layer details.
+- Slide the layers bar at the bottom to inspect individual layers and identify any potential issues.
+- Select “Toolpaths to Disk”.
 - Save the generated G-code file.
-- Transfer this G-code file to the printer for printing.
+- Transfer the G-code file to the printer for printing.
 
-## 12. How 3D Printing Works:
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00012.png)
 
-1. Create 3D Model:
-   - Design the 3D model using CAD software like Autodesk Fusion 360, Solidworks, etc.
-   - Save the model in STL file format.
-   - Alternatively, download pre-made 3D models from sites like thingiverse.com or grabcad.com.
+## 10. **How 3D Printing Works?**
 
-2. Slicing the 3D Model:
-   - Import the STL file into slicing software to generate G-code and movement commands for the 3D printer.
+### 1. Create 3D Model
 
-3. 3D Printing:
-   - Browse the prepared G-code file from the slicing software.
-   - Initiate the printing process by selecting the file to print.
+- Use CAD software like Autodesk Fusion 360, Solidworks, etc., to create a 3D model. The printer uses the STL file format. Alternatively, ready-made 3D models can be downloaded from websites like thingiverse.com, grabcad.com, etc.
 
-4. Post-Printing:
-   - Once printing is complete, remove the part from the printer.
-   - Post-processing, such as removing supports, may be needed based on the model's geometry.
+### 2. Slicing 3D Model
 
-## 13. About the Slicing Process:
+- Import the STL file (3D Model) into slicing software. This prepares the file (generates G-code, movement commands) for use in the 3D Printer.
 
-- Additive manufacturing, or 3D printing as itʼs often called, is a manufacturing process that has been developing steadily since 1984.
-- Invented by Charles (Chuck) Hull in 1983, the process allows three-dimensional objects to be printed from digital data.
-- 3D printing (or additive manufacturing) is a process of making three dimensional solid objects from a digital file.
-- The creation of a 3D printed object is achieved using additive processes. In an additive process an object is created by laying down successive 2D layers of materials, layer by layer until the object is created. Each of these layers can be seen as a thinly sliced horizontal cross-section of the eventual object.
-- 3D printing is a bit like making a loaf of bread in reverse. ʻImagine baking each individual slices of bread and then gluing them together into a whole loaf (as opposed to making a whole loaf and then slicing it, like a baker does).
-- 3D printing is the process of creating an object, from thousands of tiny slices; slice by slice.
+### 3. 3D Printing
 
-## 14. About Creating STL files
+- Access the prepared G-code file and start the printing process.
 
-- You can export 3D Models in .STL file format in almost any 3D Modeling software like Solidworks.
-- It's important to check the stl export file properties, such as angular tolerances and deviation (we recommend 0.05mm deviation and 3 degrees or less for high quality parts).
-- Another option is to download ready stl file directly from free websites such as thingiverse.com, grabcad.com, myminifactory.com.
+### 4. 3D Model Ready to Use
+
+- Once the printing is complete, remove the part from the machine. Post-processing might be necessary based on the model's geometry (e.g., removing supports).
 
 
+## 11. **About the Slicing Process**
 
+- Additive manufacturing, commonly known as 3D printing, has been evolving since 1984. Charles (Chuck) Hull invented it in 1983, enabling the creation of three-dimensional objects from digital data.
+- 3D printing, also called additive manufacturing, involves producing three-dimensional solid objects from a digital file. This is achieved using additive processes, where successive 2D layers of materials are laid down one by one to create the object. Each layer represents a thinly sliced horizontal cross-section of the final object.
+- Comparing it to baking bread in reverse helps to understand the process. Imagine baking individual slices of bread and then assembling them into a complete loaf, rather than slicing a whole loaf made by a baker.
+- 3D printing creates an object by constructing it layer by layer, akin to assembling thousands of tiny slices into a whole. It's a meticulous process of building up the object.
 
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00011.png)
 
+## 12. **About Creating STL Files**
 
+- You can export 3D Models in .STL file format using various 3D modeling software like Solidworks.
+- Ensure to review the STL export file properties, including angular tolerances and deviation. We recommend maintaining a deviation of 0.05mm and 3 degrees or less for high-quality parts.
+- Alternatively, ready-to-use STL files can be directly downloaded from free websites like thingiverse.com, grabcad.com, and myminifactory.com.
 
-
+![](https://github.com/mehtaheino/Chocolate-3D-Printer/blob/415cdc66efda05f98d844cba6ed461663717ee81/Assets%20-%20Images%20and%20PDF/MHI3D_FOOD_00010.png)
 
