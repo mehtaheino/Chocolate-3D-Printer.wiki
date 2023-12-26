@@ -1,16 +1,6 @@
-## 1. Getting started with MANU Easy 3D Food Printer
+## 1. Introduction Food printer Arm
 
-1. Unboxing and getting the printer ready
-2. Connect wifi
-3. Setup Simplify3D
-4. Cleaning, Chocolate preparation & filing
-5. First print
-6. Temperature & Fan speed
-7. Slicing best practices
-
-## 2. Introduction Food printer Arm
-
-## 3. Steps to follow:
+## 2. Steps to follow:
 
 A. Clean your printer.
    a. For refill
@@ -20,7 +10,7 @@ B. Preparing your chocolate
 
 C. Filling food on printer.
 
-## 4. A - b. Cleaning
+## 3. A - b. Cleaning
 
 a. Refill cleaning procedure.
 b. For through out cleaning.
@@ -28,7 +18,7 @@ b. For through out cleaning.
 - For both procedure follow 1,2,3,4 steps and follow their pages.
 - If you are having difficulties to remove nozzle cap. Turn on your Printer. Let your cylinder heat it up for 3 minutes.
 
-## 5. A - a. Cleaning.Normal Refill procedure.
+## 4. A - a. Cleaning.Normal Refill procedure.
 
 After following 1, 2, 3, 4 steps:
 
@@ -40,7 +30,7 @@ After following 1, 2, 3, 4 steps:
 
 - Wipe cylinder opening area with a dry towel. The nozzle hole should be absolutely clean and opened either mechanically with a brush or with pressured air to remove all remnants of chocolate from the nozzle walls.
 
-## 6. A - b. For through out cleaning.
+## 5. A - b. For through out cleaning.
 
 After following 1,2,3,4 steps.
 
@@ -51,16 +41,16 @@ After following 1,2,3,4 steps.
   
 Note: Ensure the nozzle hole is absolutely clean!
 
-## 7. A - c. Assembly after cleaning
+## 6. A - c. Assembly after cleaning
 
-## 8. B - Pre-check before preparing chocolate.
+## 7. B - Pre-check before preparing chocolate.
 
 - Ensure the cleaning guide is comprehensive.
 - Confirm the printer is powered on.
 - Lower the piston to the X position.
   - To move the piston to the X position, click "retract" on the screen or from the Duet interface.
 
-## 9. B - 1 - Seeding Guide: Preparation Checklist
+## 8. B - 1 - Seeding Guide: Preparation Checklist
 
 1. Microwave (440 watts)
 2. Timer
@@ -75,7 +65,7 @@ Important Note:
 Ensure precise timing using the timer.
 Even a 2-second difference can affect your print!
 
-## 10. B - 2 - Seeding guide
+## 9. B - 2 - Seeding guide
 
 1. Heat the coffee cup for 20 seconds.
    - Measure the cup temperature with a thermometer.
@@ -104,11 +94,11 @@ Even a 2-second difference can affect your print!
 - Pour the mixture into the printer cylinder.
 - Initiate your printing process.
 
-## 11. C - Filling procedure.
+## 10. C - Filling procedure.
 
 - When you have ready food to print follow the instruction.
 
-## 12. Suggested chocolate
+## 11. Suggested chocolate
 
 Master Martinin AX36AA suklaa tuotenumero 106630 kuorrutussuklaa tumma palmuton 20 kg
 
