@@ -1,6 +1,8 @@
 ## Home
 https://github.com/mehtaheino/Chocolate-3D-Printer/wiki
 
+* Previous Wiki Page link (Printer Documentation): https://www.wiki.mehtaheino.com/
+
 ## MANU 3D Printer, an extrusion-based FFF printer
 
 * [Step 1. Unboxing and getting the printer ready](https://github.com/mehtaheino/MANU-3D-Printer/wiki/Step-1.-Unboxing-and-getting-the-printer-ready)
