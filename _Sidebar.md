@@ -17,3 +17,4 @@ https://github.com/mehtaheino/Chocolate-3D-Printer/wiki
 ## MANU Food 3D Printer, Piston Extrusion-Based Chocolate 3D Printer
 * For chocolate Printer: https://github.com/mehtaheino/Chocolate-3D-Printer/wiki
 * Discussion (Q&A) on GitHub: https://github.com/orgs/mehtaheino/discussions
+* Previous Wiki Page link (Printer Documentation): https://www.wiki.mehtaheino.com/
